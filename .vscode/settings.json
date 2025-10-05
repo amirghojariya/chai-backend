@@ -5,8 +5,10 @@
         "other": "off"
     },
     "editor.suggestOnTriggerCharacters": true,
-    "editor.parameterHints.enabled": false,
+    "editor.parameterHints.enabled": true,
     "editor.inlineSuggest.enabled": false,
     "editor.wordBasedSuggestions": "off",
     "editor.acceptSuggestionOnEnter": "off"
 }
+
+
