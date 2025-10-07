@@ -1,0 +1,17 @@
+{
+    "workbench.colorCustomizations": {
+        "editor.tokenColorCustomizations": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "keyword",
+                        "storage.type"
+                    ],
+                    "settings": {
+                        "foreground": "#FFFF00"
+                    }
+                }
+            ]
+        }
+    }
+}
