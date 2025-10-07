@@ -47,13 +47,10 @@ const videoSchema = new Schema(
 
     },
 
-    {
-        timeStamps: true
-    }
+    { timeStamps: true }
 )
 
 // videoSchema.plugin(mongooseAggregatePaginate)
-
 
 
 

@@ -22,7 +22,7 @@ const uploadOnCloudinary = async (localFilePath) => {
 
 
     } catch (error) {
-        fs.unlinkSync(localFilePath) 
+        fs.unlinkSync(localFilePath)
         console.error("Cloudinary Upload Failed:", error)
         return null;
     }
