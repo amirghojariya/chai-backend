@@ -4,7 +4,7 @@ import { User } from "../models/user.model.js"
 import { uploadOnCloudinary } from "../utils/cloudinary.js"
 import { ApiResponse } from "../utils/ApiResponse.js"
 import jwt from "jsonwebtoken"
-import mongoose, { Mongoose } from "mongoose";
+import mongoose, { mongoose } from "mongoose";
 
 
 const generateAccessAndRefereshTokens = async (userId) => {
@@ -471,11 +471,6 @@ const getWatchHistory = asyncHandler(async (req, res) => {
 })
 
 
-
-
-
-
-
 export {
     registerUser,
     loginUser,
@@ -489,7 +484,5 @@ export {
     getUserchannelProfile,
     getWatchHistory
 }
-
-
 
 
